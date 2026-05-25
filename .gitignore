@@ -1,0 +1,27 @@
+# Build outputs
+build/
+Build/
+Binaries/
+*.vst3
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.obj
+
+# IDE/local files
+*.user
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.ipch
+.vs/
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
